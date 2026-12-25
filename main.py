@@ -9,7 +9,7 @@ make.fun bounty entry: writes a single line of exactly 12 words
 import os
 from pathlib import Path
 
-LINE = "Recalculating: Mrs. Chen's roof again; she has changed the locks permanently, Santa."
+LINE = "Ninth wrong roof, Santa: I quit; Mrs. Alvarez's lawyer is serving papers."
 
 
 def main() -> None:

@@ -8,11 +8,12 @@ A [make.fun](https://make.fun/bounty/u-gemsen-one-line-from-santa-s-gps-after-th
 
 ## The line
 
-> Recalculating: Mrs. Chen's roof again; she has changed the locks permanently, Santa.
+> Ninth wrong roof, Santa: I quit; Mrs. Alvarez's lawyer is serving papers.
 
 That is exactly 12 words and under 200 characters, on a single line.
-The GPS is polite, the roof is familiar, and Mrs. Chen has made her
-decision permanent — Santa is being routed away for good.
+The weary GPS retaliates by quitting for good, and the escalation
+lands in the final words: Mrs. Alvarez's lawyer is already serving
+papers, so Santa loses his navigator and gains a legal problem.
 
 ## Run
 
