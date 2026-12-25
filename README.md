@@ -13,7 +13,8 @@ A [make.fun](https://make.fun/bounty/u-gemsen-one-line-from-santa-s-gps-after-th
 That is exactly 12 words and under 200 characters, on a single line.
 The weary GPS retaliates by quitting for good, and the escalation
 lands in the final words: Mrs. Alvarez's lawyer is already serving
-papers, so Santa loses his navigator and gains a legal problem.
+papers, so Santa loses his navigator and gains a legal problem
+waiting for him at Mrs. Alvarez's chimney.
 
 ## Run
 
