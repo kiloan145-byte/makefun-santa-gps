@@ -8,13 +8,13 @@ A [make.fun](https://make.fun/bounty/u-gemsen-one-line-from-santa-s-gps-after-th
 
 ## The line
 
-> Ninth wrong roof, Santa: I quit; Mrs. Alvarez's lawyer is serving papers.
+> Recalculating: ninth wrong chimney, Santa; Brenda's twins still proudly call you Daddy.
 
 That is exactly 12 words and under 200 characters, on a single line.
-The weary GPS retaliates by quitting for good, and the escalation
-lands in the final words: Mrs. Alvarez's lawyer is already serving
-papers, so Santa loses his navigator and gains a legal problem
-waiting for him at Mrs. Alvarez's chimney.
+The weary GPS names one specific chimney and one specific household,
+then saves the relationship twist for the final word: Brenda's twins
+still proudly call Santa "Daddy", so the ninth wrong roof exposes a
+secret family Santa cannot navigate away from.
 
 ## Run
 
